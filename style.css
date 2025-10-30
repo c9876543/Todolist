@@ -1,0 +1,137 @@
+body {
+  margin: 0;
+  background: linear-gradient(135deg, #fff7e0 0%, #fff1c1 100%);
+  font-family: 'Pretendard', 'Noto Sans KR', sans-serif;
+  color: #333;
+}
+
+.todo-container {
+  max-width: 420px;
+  margin: 60px auto;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.todo-container h1 {
+  background: #FDD55C;
+  color: #333;
+  text-align: center;
+  padding: 1.2em;
+  margin: 0;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.input-area {
+  display: flex;
+  padding: 1em;
+  border-bottom: 1px solid #eee;
+  gap: 10px;
+}
+
+#task-input {
+  flex: 1;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 14px;
+  outline: none;
+  transition: border 0.3s;
+}
+
+#task-input:focus {
+  border-color: #FDD55C;
+}
+
+#add-btn {
+  background: #FDD55C;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 16px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+
+#add-btn:hover {
+  background: #fcd23a;
+  transform: translateY(-2px);
+}
+
+.task-tabs {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  position: relative;
+  border-bottom: 1px solid #eee;
+  background: #fff;
+  height: 44px;
+}
+
+.task-tabs div {
+  flex: 1;
+  text-align: center;
+  line-height: 44px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: color 0.3s;
+  padding: 0; 
+}
+
+.task-tabs div.active,
+.task-tabs div:hover {
+   color: #f5ca3c; 
+}
+
+#under-line {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 33.33%;
+  height: 2px;
+  background-color: #f5ca3c;
+  border-radius: 2px;
+  transition: all 0.25s ease-in-out;
+}
+
+#task-board {
+  padding: 1em;
+}
+
+.task {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fafafa;
+  border: 1px solid #eee;
+  border-radius: 10px;
+  padding: 10px 14px;
+  margin-bottom: 10px;
+  transition: 0.2s;
+}
+
+.task:hover {
+  background: #fff8d1;
+}
+
+.task-done {
+  text-decoration: line-through;
+  color: #aaa;
+}
+
+button {
+  border: none;
+  background: transparent;
+  font-size: 13px;
+  font-weight: 600;
+  color: #555;
+  cursor: pointer;
+  margin-left: 6px;
+}
+
+button:hover {
+  color: #FDD55C;
+}
